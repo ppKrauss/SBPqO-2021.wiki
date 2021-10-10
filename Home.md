@@ -12,3 +12,4 @@ Conforme [este gist](https://gist.github.com/gunjanpatel/18f9e4d1eb609597c50c211
 2. `git reset HEAD^ --hard`
 3. `git push origin -f`
 
+Se for para um commit específico, usar [conforme dica](https://stackoverflow.com/a/14091182/287948), no passo 2 o comando `git reset --hard $SHA1_commit`. 
