@@ -1,7 +1,7 @@
 Welcome to the SBPqO-2021 wiki!
 
-* [[Andamento]] 
-* [[Correções Planilha]]
+* [[Andamento]]: migrando para  READMEs
+* Correções Planilha: ver [issues/1](https://github.com/ppKrauss/SBPqO-2021/issues/1)
 
 ------
 
